@@ -11,6 +11,6 @@ on:
 
 jobs:
   call-greeting:
-    uses: athira-jpg/reusable-workflow-repo/.github/workflows/reusable-greeting.yml@main
+    uses: athira-jpg/roadmap/.github/workflows/reusable-greeting.yml@main
     with:
       actor: ${{ inputs.actor }}
