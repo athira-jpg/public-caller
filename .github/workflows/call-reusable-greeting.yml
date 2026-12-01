@@ -1,0 +1,16 @@
+
+name: "Lesson 3 - Exercise 1 (Caller)"
+
+on:
+  workflow_dispatch:
+    inputs:
+      actor:
+        description: "The person who will receive the greeting"
+        required: true
+        type: string
+
+jobs:
+  call-greeting:
+    uses: athira-jpg/reusable-workflow-repo/.github/workflows/reusable-greeting.yml@main
+    with:
+      actor: ${{ inputs.actor }}
